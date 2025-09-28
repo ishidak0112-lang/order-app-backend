@@ -1,0 +1,3 @@
+rootProject.name = 'order-app-demo'
+
+include 'order-app-backend'
